@@ -3,7 +3,10 @@ name = "fastapi-intro-task-9"
 version = "0.1.0"
 description = "Exercise"
 requires-python = ">=3.10"
-dependencies = ["fastapi[standard]>=0.115,<1.0"]
+dependencies = [
+    "fastapi[standard]>=0.115,<1.0",
+    "python-multipart>=0.0.32",
+]
 
 [dependency-groups]
 dev = ["pytest>=8.3"]
